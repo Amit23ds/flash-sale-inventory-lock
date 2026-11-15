@@ -174,7 +174,7 @@ Machine: Apple M4. The app, MySQL and Redis run in a Colima VM with 2 CPUs and 2
 
 Metrics are never tagged with `productId` or `userId`, which would create one time series per product or user.
 
-<!-- FILL: Grafana screenshot -->
+
 
 ## CI and coverage
 
